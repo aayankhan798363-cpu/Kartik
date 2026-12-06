@@ -3,9 +3,9 @@ import os
 # ==========================================
 # BOT & MONGODB CONFIGURATION
 # ==========================================
-BOT_TOKEN = os.getenv("BOT_TOKEN", "9184480205:AAH9-8R8eQaqteAvj5MMT3BXoBL3k4Dcy1E")
-BOT_USERNAME = os.getenv("BOT_USERNAME", "@AutodmRich_bot")
-ADMINS = [a for a in ["8713240995", "7577713537"] if a]
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9078011909:AAEM0e91eh1IbAMcmw--rP6RO7hCWxlgC7s")
+BOT_USERNAME = os.getenv("BOT_USERNAME", "@SHREYA_VIP_BOT")
+ADMINS = [a for a in ["6090924056", "7577713537"] if a]
 
 # MongoDB Connection
 MONGO_URI = os.getenv("MONGO_URI", "mongodb+srv://monjitbora161_db_user:tonny%40123@tonny.rc1s0tu.mongodb.net/tonny?retryWrites=true&w=majority&appName=tonny")
